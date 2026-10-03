@@ -5,44 +5,44 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [1.4.10] = 2026-10-03
+## [1.4.10] - 2026-10-03
 
 ### Fixed
 
 - Fixed startup error on Anki 26.09
 
-## [1.4.9] = 2026-05-09
+## [1.4.9] - 2026-05-09
 
 ### Fixed
 
 - Update for security fixes in Anki 25.09.3+
 
-## [1.4.8] = 2026-04-21
+## [1.4.8] - 2026-04-21
 
 ### Fixed
 
 - Fix Nadeshiko provider failing due to website changes to allowed maximum sentence count.
 
-## [1.4.7] = 2026-03-22
+## [1.4.7] - 2026-03-22
 
 ### Fixed
 
 - Improved error handling for multiple-provider filters so that one failing provider doesn't provide others from displaying results.
 - Updated Nadeshiko provider for recent website changes.
 
-## [1.4.6] = 2026-02-14
+## [1.4.6] - 2026-02-14
 
 ### Fixed
 
 - Fix error when updating the add-on on Windows. You might need to download the add-on package from here on GitHub and run it with Anki closed to apply the update correctly. If you don't need to preserve your settings, you can just delete the add-on completely and reinstall it.
 
-## [1.4.5] = 2026-02-14
+## [1.4.5] - 2026-02-14
 
 ### Fixed
 
 - Fixed an error when a lookup in the SKELL website returns no results.
 
-## [1.4.4] = 2026-01-30
+## [1.4.4] - 2026-01-30
 
 ### Fixed
 
