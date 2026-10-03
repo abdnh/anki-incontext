@@ -4,9 +4,9 @@ import bz2
 import csv
 import sqlite3
 import tempfile
+from collections.abc import Callable
 from pathlib import Path
 from types import TracebackType
-from typing import Callable
 
 import requests
 

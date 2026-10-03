@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 import functools
-from typing import Callable
+from collections.abc import Callable
 
 from aqt import Qt, gui_hooks, mw
 from aqt.main import MainWindowState

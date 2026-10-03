@@ -126,7 +126,7 @@ def on_card_will_show(text: str, card: Card, kind: str) -> str:
 
 
 def on_webview_will_set_content(web_content: WebContent, context: Any | None) -> None:
-    if not isinstance(context, (Reviewer, Previewer, CardLayout)):
+    if not isinstance(context, Reviewer | Previewer | CardLayout):
         return
     web_content.css.append(f"{WEB_BASE}/incontext.css")
     web_content.js.append(f"{WEB_BASE}/incontext.js")
