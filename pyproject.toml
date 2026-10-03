@@ -14,9 +14,8 @@ classifiers = [
 license = "AGPL-3.0-or-later"
 dynamic = ["version"]
 dependencies = [
-    "ankiutils",
+    "ankiutils[sentry]",
     "pycountry>=24.6.1",
-    "sentry-sdk>=2.35.0",
     "skell-downloader",
     "tdk",
     "protobuf",
@@ -36,14 +35,12 @@ nadeshiko-api-client = { git = "https://github.com/abdnh/nadeshiko-api-client", 
 [dependency-groups]
 dev = [
     "ankiscripts[forms,template]",
-    "ankiutils[sentry]",
     "aqt[qt]",
     "mypy>=1.15.0",
     "prek>=0.2.30",
     "pytest>=8.3.5",
     "pytest-cov>=6.1.1",
     "ruff>=0.11.7",
-    "sentry-sdk>=2.35.0",
     "types-requests",
     "types-protobuf",
 ]
