@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from typing import Any, Generic, TypeVar, cast
 
 from ..db import Sentence, SentenceDB
-from ..exceptions import InContextUnsupportedLanguageError
+from ..exceptions import InContextError, InContextUnsupportedLanguageError
 
 
 @dataclass
@@ -59,7 +59,12 @@ class SentenceProvider(Generic[T], ABC):
             language = self.supported_languages[0]
         sentences.extend(self.get_cached_sentences(word, language, limit))
         if not limit or len(sentences) < limit:
-            fetched = self.fetch(word, language)
+            try:
+                fetched = self.fetch(word, language)
+            except InContextError:
+                raise
+            except Exception as exc:
+                raise InContextError(str(exc)) from exc
             if fetched:
                 with self.db.lock:
                     self.db.add_sentences(fetched)
